@@ -1,7 +1,7 @@
-base-temp := ./template.json
-bl-temp := ./template-borderless.json
+base-temp := template.json
+bl-temp := template-borderless.json
 extension := ./extension.json
-out-dir := ./stylesheets/
+out-dir := ./stylesheets
 
 build: bordered
 	echo "Package files into importable flex archive"
@@ -9,12 +9,11 @@ build: bordered
 
 bordered: borderless
 	echo "Buidling bordered variant..."
-	bloom build $(base-temp) --format rgb --plain -o $(out-dir)
+	bloom build $(base-temp) -o $(out-dir) --format rgb --plain --prefix + --skip-readme-update
 
 borderless:
 	echo "Buidling borderless variant..."
-	$(MAKE) clean
-	bloom build $(bl-temp) --format rgb --plain -o $(out-dir)
+	bloom build $(bl-temp) -o $(out-dir) --format rgb --plain --prefix + --skip-readme-update
 	@for f in $(out-dir)/*.json; do mv "$$f" "$${f%.json}-borderless.json"; done
 
 clean:
