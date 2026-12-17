@@ -7,6 +7,7 @@
     "--secondary-variant": "rgba(64, 61, 82, 1)",
     "--background": "rgba(25, 23, 36, 1)",
     "--background-variant": "rgba(64, 61, 82, 1)",
+    "--mod-background": "rgba(38, 35, 58, 1)",
     "--surface": "rgba(31, 29, 46, 1)",
     "--surface-variant": "rgba(64, 61, 82, 1)",
     "--popup-surface": "rgba(38, 35, 58, 1)",
@@ -67,8 +68,9 @@
     "shadow-elevation": "2dp",
     "text-max-lines": "1"
   },
-  "key[code=-201,-202,-203]": {
-    "font-size": "18sp"
+  "key[code=-11,-201,-202,-203,-227,-7,32,44,46]": {
+    "font-size": "18sp",
+    "background": "var(--mod-background)"
   },
   "key[code=-204,-205]": {
     "font-size": "12sp"
@@ -81,7 +83,6 @@
     "foreground": "var(--on-primary)"
   },
   "key[code=32]": {
-    "background": "var(--surface)",
     "foreground": "var(--on-surface-variant)",
     "font-size": "12sp",
     "text-overflow": "ellipsis"
