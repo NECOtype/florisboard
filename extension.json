@@ -2,7 +2,7 @@
   "$": "ime.extension.theme",
   "meta": {
     "id": "io.github.necotype.florisboard",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "title": "Rosé Pine",
     "description": "All natural pine, faux fur and a bit of soho vibes for the classy minimalist",
     "maintainers": [ "NECOdes <mailto:henlo@necodes.tf>" ],
@@ -10,38 +10,218 @@
   },
   "themes": [
     {
-      "id": "rose-pine",
-      "label": "Rosé Pine",
+      "id": "rose-pine-love",
+      "label": "Rosé Pine (Love)",
       "authors": [ "NECOdes" ],
       "isNight": true
     },
     {
-      "id": "rose-pine-borderless",
-      "label": "Rosé Pine (Borderless)",
+      "id": "rose-pine-gold",
+      "label": "Rosé Pine (Gold)",
       "authors": [ "NECOdes" ],
       "isNight": true
     },
     {
-      "id": "rose-pine-moon",
-      "label": "Rosé Pine Moon",
+      "id": "rose-pine-rose",
+      "label": "Rosé Pine (Rose)",
       "authors": [ "NECOdes" ],
       "isNight": true
     },
     {
-      "id": "rose-pine-moon-borderless",
-      "label": "Rosé Pine Moon (Borderless)",
+      "id": "rose-pine-pine",
+      "label": "Rosé Pine (Pine)",
       "authors": [ "NECOdes" ],
       "isNight": true
     },
     {
-      "id": "rose-pine-dawn",
-      "label": "Rosé Pine Dawn",
+      "id": "rose-pine-foam",
+      "label": "Rosé Pine (Foam)",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-iris",
+      "label": "Rosé Pine (Iris)",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-moon-love",
+      "label": "Rosé Pine Moon (Love)",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-moon-gold",
+      "label": "Rosé Pine Moon (Gold)",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-moon-rose",
+      "label": "Rosé Pine Moon (Rose)",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-moon-pine",
+      "label": "Rosé Pine Moon (Pine)",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-moon-foam",
+      "label": "Rosé Pine Moon (Foam)",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-moon-iris",
+      "label": "Rosé Pine Moon (Iris)",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-dawn-love",
+      "label": "Rosé Pine Dawn (Love)",
       "authors": [ "NECOdes" ],
       "isNight": false
     },
     {
-      "id": "rose-pine-dawn-borderless",
-      "label": "Rosé Pine Dawn (Borderless)",
+      "id": "rose-pine-dawn-gold",
+      "label": "Rosé Pine Dawn (Gold)",
+      "authors": [ "NECOdes" ],
+      "isNight": false
+    },
+    {
+      "id": "rose-pine-dawn-rose",
+      "label": "Rosé Pine Dawn (Rose)",
+      "authors": [ "NECOdes" ],
+      "isNight": false
+    },
+    {
+      "id": "rose-pine-dawn-pine",
+      "label": "Rosé Pine Dawn (Pine)",
+      "authors": [ "NECOdes" ],
+      "isNight": false
+    },
+    {
+      "id": "rose-pine-dawn-foam",
+      "label": "Rosé Pine Dawn (Foam)",
+      "authors": [ "NECOdes" ],
+      "isNight": false
+    },
+    {
+      "id": "rose-pine-dawn-iris",
+      "label": "Rosé Pine Dawn (Iris)",
+      "authors": [ "NECOdes" ],
+      "isNight": false
+    },
+    {
+      "id": "rose-pine-love-borderless",
+      "label": "Rosé Pine (Love) Borderless",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-gold-borderless",
+      "label": "Rosé Pine (Gold) Borderless",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-rose-borderless",
+      "label": "Rosé Pine (Rose) Borderless",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-pine-borderless",
+      "label": "Rosé Pine (Pine) Borderless",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-foam-borderless",
+      "label": "Rosé Pine (Foam) Borderless",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-iris-borderless",
+      "label": "Rosé Pine (Iris) Borderless",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-moon-love-borderless",
+      "label": "Rosé Pine Moon (Love) Borderless",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-moon-gold-borderless",
+      "label": "Rosé Pine Moon (Gold) Borderless",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-moon-rose-borderless",
+      "label": "Rosé Pine Moon (Rose) Borderless",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-moon-pine-borderless",
+      "label": "Rosé Pine Moon (Pine) Borderless",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-moon-foam-borderless",
+      "label": "Rosé Pine Moon (Foam) Borderless",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-moon-iris-borderless",
+      "label": "Rosé Pine Moon (Iris) Borderless",
+      "authors": [ "NECOdes" ],
+      "isNight": true
+    },
+    {
+      "id": "rose-pine-dawn-love-borderless",
+      "label": "Rosé Pine Dawn (Love) Borderless",
+      "authors": [ "NECOdes" ],
+      "isNight": false
+    },
+    {
+      "id": "rose-pine-dawn-gold-borderless",
+      "label": "Rosé Pine Dawn (Gold) Borderless",
+      "authors": [ "NECOdes" ],
+      "isNight": false
+    },
+    {
+      "id": "rose-pine-dawn-rose-borderless",
+      "label": "Rosé Pine Dawn (Rose) Borderless",
+      "authors": [ "NECOdes" ],
+      "isNight": false
+    },
+    {
+      "id": "rose-pine-dawn-pine-borderless",
+      "label": "Rosé Pine Dawn (Pine) Borderless",
+      "authors": [ "NECOdes" ],
+      "isNight": false
+    },
+    {
+      "id": "rose-pine-dawn-foam-borderless",
+      "label": "Rosé Pine Dawn (Foam) Borderless",
+      "authors": [ "NECOdes" ],
+      "isNight": false
+    },
+    {
+      "id": "rose-pine-dawn-iris-borderless",
+      "label": "Rosé Pine Dawn (Iris) Borderless",
       "authors": [ "NECOdes" ],
       "isNight": false
     }

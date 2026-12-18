@@ -5,7 +5,7 @@ out-dir := ./stylesheets
 
 build: bordered
 	echo "Package files into importable flex archive"
-	zip -r rosepine-$(GITHUB_REF_NAME).flex $(out-dir) $(extension)
+	zip -j rosepine-$(GITHUB_REF_NAME).flex $(out-dir)/rose-pine/* $(out-dir)/rose-pine-moon/* $(out-dir)/rose-pine-dawn/* $(extension)
 
 bordered: borderless
 	echo "Buidling bordered variant..."
@@ -14,8 +14,8 @@ bordered: borderless
 borderless:
 	echo "Buidling borderless variant..."
 	bloom build $(bl-temp) -o $(out-dir) --format rgb --plain --prefix + --skip-readme-update
-	@for f in $(out-dir)/*.json; do mv "$$f" "$${f%.json}-borderless.json"; done
+	@for f in $(out-dir)/*/*.json; do mv "$$f" "$${f%.json}-borderless.json"; done
 
 clean:
 	echo "Cleaning up..."
-	rm $(out-dir)/*
+	rm -rf $(out-dir)/*
